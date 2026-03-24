@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jorge | Full-Stack Developer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Fira+Code&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body data-lang="es">
+
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <nav>
+        <div class="nav-container">
+            <div class="logo">&lt; jorge.dev /&gt;</div>
+            <div class="nav-right">
+                <div class="links">
+                    <a href="#stack" data-section="nav-stack">STACK</a>
+                    <a href="#projects" data-section="nav-projects">PROYECTOS</a>
+                    <a href="#contact" data-section="nav-contact">CONTACTO</a>
+                </div>
+                <div class="nav-controls">
+                    <button id="lang-toggle" class="control-btn">EN</button>
+                    <button id="theme-toggle" class="control-btn">🌙</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="profile-wrapper">
+                    <img src="avatar.png" alt="Jorge" class="profile-img">
+                </div>
+                <div class="badge" data-section="hero-badge">● Disponible para nuevos retos</div>
+                <h1 data-section="hero-title">Building <span class="highlight">modern</span> experiences.</h1>
+                <p data-section="hero-desc">Software Developer especializado en construir aplicaciones móviles y web con un enfoque en diseño eficiente y código limpio.</p>
+                <div class="btns">
+                    <a href="#projects" class="btn-fill" data-section="btn-projects">Ver Proyectos</a>
+                    <a href="https://github.com/JorgeValenciaC" target="_blank" class="btn-outline">GitHub</a>
+                </div>
+            </div>
+
+            <div class="code-window">
+                <div class="dots">
+                    <span style="background: #ff5f56;"></span>
+                    <span style="background: #ffbd2e;"></span>
+                    <span style="background: #27c93f;"></span>
+                </div>
+                <pre><code><span class="p">const</span> <span class="c">dev</span> = {
+  nombre: <span class="g">'Jorge'</span>,
+  rol: <span class="g">'Full-Stack'</span>,
+  ubicacion: <span class="g">'Medellín'</span>,
+  open: <span class="o">true</span>
+};</code></pre>
+            </div>
+        </div>
+    </header>
+
+    <section id="stack" class="stack-section">
+        <div class="section-header">
+            <h2 data-section="stack-h2">🛠 My Tech Stack</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="stack-group">
+            <h3 data-section="stack-lang">🔧 Languages</h3>
+            <div class="tags-grid">
+                <span class="tag tag-java">JAVA</span>
+                <span class="tag tag-php">PHP</span>
+                <span class="tag tag-html">HTML5</span>
+                <span class="tag tag-css">CSS3</span>
+                <span class="tag tag-js">JAVASCRIPT</span>
+                <span class="tag tag-python">PYTHON</span>
+            </div>
+        </div>
+        <div class="stack-group">
+            <h3 data-section="stack-frameworks">💻 Frameworks & Libraries</h3>
+            <div class="tags-grid">
+                <span class="tag tag-laravel">LARAVEL</span>
+                <span class="tag tag-flutter">FLUTTER</span>
+                <span class="tag tag-node">NODE.JS</span>
+                <span class="tag tag-tailwind">TAILWINDCSS</span>
+                <span class="tag tag-react">REACT</span>
+                <span class="tag tag-react-native">REACT NATIVE</span>
+            </div>
+        </div>
+        <div class="stack-group">
+            <h3 data-section="stack-tools">⚙️ Tools & Environment</h3>
+            <div class="tags-grid">
+                <span class="tag tag-git">GIT</span>
+                <span class="tag tag-docker">DOCKER</span>
+                <span class="tag tag-github">GITHUB</span>
+                <span class="tag tag-postman">POSTMAN</span>
+                <span class="tag tag-figma">FIGMA</span>
+                <span class="tag tag-ubuntu">UBUNTU</span>
+            </div>
+        </div>
+        <div class="stack-group">
+            <h3 data-section="stack-ides">💻 IDEs</h3>
+            <div class="tags-grid">
+                <span class="tag tag-intellij">IntelliJ IDEA</span>
+                <span class="tag tag-android">ANDROID STUDIO</span>
+                <span class="tag tag-vscode">VISUAL STUDIO CODE</span>
+                <span class="tag tag-vs">VISUAL STUDIO</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <div class="section-header">
+            <h2 data-section="projects-h2">📂 Proyectos Destacados</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-header"><span class="folder-icon">📁</span></div>
+                <h3>Ecoturistea</h3>
+                <p data-section="project-1-desc">Plataforma enfocada en el turismo ecológico y sostenible, permitiendo la gestión y reserva de experiencias naturales.</p>
+                <div class="project-tech"><span>React</span><span>JavaScript</span><span>PostgreSQL</span></div>
+                <a href="https://github.com/JorgeValenciaC/Ecoturistea.git" target="_blank" class="btn-project" data-section="btn-github">Ver en GitHub</a>
+            </div>
+            <div class="project-card">
+                <div class="project-header"><span class="folder-icon">📁</span></div>
+                <h3>Mobile Chat App</h3>
+                <p data-section="project-2-desc">App de mensajería en tiempo real con Flutter y Firebase para comunicación instantánea y segura.</p>
+                <div class="project-tech"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+                <a href="https://github.com/JorgeValenciaC" target="_blank" class="btn-project" data-section="btn-github">Ver en GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <div class="section-header">
+            <h2 data-section="nav-contact">📩 Contacto</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="contact-container">
+            <div class="contact-terminal">
+                <div class="terminal-header">
+                    <span class="t-dot" style="background: #ff5f56;"></span>
+                    <span class="t-dot" style="background: #ffbd2e;"></span>
+                    <span class="t-dot" style="background: #27c93f;"></span>
+                    <span class="terminal-title">contact.js</span>
+                </div>
+                <div class="terminal-body">
+                    <p class="t-comment" data-section="contact-comment">// ¿Listo para llevar tu idea al siguiente nivel?</p>
+                    <h3 data-section="contact-title">Trabajemos en tu <span class="highlight">próximo proyecto</span></h3>
+                    <p class="t-text" data-section="contact-desc">Si buscas a alguien que se tome en serio el código y la experiencia de usuario, hablemos. Estoy abierto a propuestas freelance y proyectos de alto impacto.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:jorgevalenciac@gmail.com" class="contact-link">📧 jorgevalenciac@gmail.com</a>
+                        <div class="social-links-footer">
+                            <a href="#" class="social-tag">LinkedIn</a>
+                            <a href="https://github.com/JorgeValenciaC" target="_blank" class="social-tag">GitHub</a>
+                        </div>
+                    </div>
+                    <a href="mailto:jorgevalenciac@gmail.com" class="btn-terminal-action" data-section="contact-btn">Hablemos de negocios</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p data-section="footer-text">&copy; 2026 jorge.dev - Built with passion in Medellín</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
